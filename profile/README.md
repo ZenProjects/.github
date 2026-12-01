@@ -41,3 +41,7 @@ SMTP pure PHP Mail Daemon (!!! Alpha project !!!)
 # [Javascript OCRA implementation](https://github.com/ZenProjects/OCRAjs)
 
 OCRA: OATH Challenge-Response Algorithm implementation in Javascript
+
+# [Zabbix Agent Proxy Exporter](https://github.com/ZenProjects/Zabbix-Agent-Proxy-Exporter)
+
+Zabbix Agent Proxy Exporter that permite to exporte zabbix_agent metric to prometheus 
